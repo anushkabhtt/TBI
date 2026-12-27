@@ -1,5 +1,5 @@
-# TBI Internship Project
-A full-stack web app with an AI feature.
+# CampusFix
+A web app where students report campus problems and staff track them until they are fixed.
 
 ## Tech Stack
 Next.js, Tailwind CSS, Express, MongoDB
